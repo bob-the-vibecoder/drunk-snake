@@ -12,4 +12,6 @@ Using Mistral:
 
 > Make me a snake like game but where the snake if it eats certain apples gets drunk and out-of-control ,goes in places at random but just for a short period of time. in some cases certain apples make the snake shorter. use Phaser JS and make it 1 html file
 
+**[https://bob-the-vibecoder.github.io/drunk-snake/index-mistral-5.html](https://bob-the-vibecoder.github.io/drunk-snake/index-mistral-5.html)**
+
 ---
